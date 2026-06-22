@@ -111,8 +111,8 @@ public class Debt implements IDebt {
 
         if (debt > agentSugar){
 
-            borrower.getResources().updateSugar(-agentSugar);
-            lender.getResources().updateSugar(+agentSugar);
+            borrower.getResources().updateSugar(-agentSugar / 2);
+            lender.getResources().updateSugar(+agentSugar / 2);
         }
         else{
 
