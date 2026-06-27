@@ -129,8 +129,8 @@ public class Debt implements IDebt {
 
         if (debt > agentSpice){
 
-            borrower.getResources().updateSpice(-agentSpice);
-            lender.getResources().updateSpice(+agentSpice);
+            borrower.getResources().updateSpice(-agentSpice / 2);
+            lender.getResources().updateSpice(+agentSpice / 2);
         }
         else{
 
